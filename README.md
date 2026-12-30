@@ -1,4 +1,4 @@
-# 📚 Revista Paradigma - UNESR
+# 📚 Revista Paradigma@InvestigadoresSigloXXI- 
 
 > **Plataforma web educativa inspirada en el pensamiento de Simón Rodríguez**
 
@@ -10,15 +10,15 @@
 
 ## 🎯 Descripción del Proyecto
 
-**Paradigma** es una revista digital desarrollada para la **Universidad Nacional Experimental Simón Rodríguez (UNESR)**. La plataforma está diseñada para ser un espacio de difusión académica, innovación educativa y pensamiento crítico, inspirado en las ideas pedagógicas de Simón Rodríguez.
+**Paradigma** es una revista digital desarrollada para el**Equipo de Investigadores Comunitarios de Innovación Tecnológica EDICIIT**. La plataforma está diseñada para ser un espacio de difusión académica, innovación educativa y pensamiento crítico, inspirado en las ideas pedagógicas de Simón Rodríguez.
 
 ### ✨ Características Principales
 
 - 🏠 **Página de Inicio**: Presentación de la revista con artículos y actividades destacadas
 - 📖 **Biblioteca**: Repositorio de artículos académicos con sistema de autenticación
 - 📅 **Calendario**: Visualización interactiva de eventos y actividades
-- 🎪 **Actividades**: Sección dedicada a las actividades del departamento EDCII
-- 👥 **Equipo**: Directorio del equipo de trabajo (profesores y estudiantes)
+- 🎪 **Actividades**: Sección dedicada a las actividades del departamento EDICIIT
+- 👥 **Equipo**: Directorio del equipo de trabajo (Investigadores- Editorial)
 
 ---
 
